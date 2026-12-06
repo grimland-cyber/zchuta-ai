@@ -1,26 +1,26 @@
 {
-  "note": "כל המסלולים, התנאים והמסמכים ברשימה הם כיווני בדיקה בלבד ויש לאמת אותם מול מקורות רשמיים.",
+  "city": "תל אביב-יפו",
+  "checked_on": "2026-10-03",
+  "note": "בדיקה ראשונית בלבד. ההחלטה הסופית היא של העירייה. מסמכים ייעודיים לכל מסלול לא אומתו.",
+  "general_conditions": [
+    "המבקש רשום כמחזיק בנכס בעירייה",
+    "מי שזכאי לכמה הנחות יקבל רק את הגבוהה מביניהן",
+    "הנחה על נכס אחד בלבד",
+    "יש לשלם את יתרת הארנונה עד 31.12, אחרת ההנחה מבוטלת"
+  ],
   "tracks": [
-    {
-      "name": "אזרח ותיק",
-      "eligibility_criteria": "TODO: verify",
-      "discount_percentage": "TODO: verify",
-      "income_threshold": "TODO: verify",
-      "required_documents": ["TODO: verify"]
-    },
-    {
-      "name": "אזרח ותיק המקבל השלמת הכנסה",
-      "eligibility_criteria": "TODO: verify",
-      "discount_percentage": "TODO: verify",
-      "income_threshold": "TODO: verify",
-      "required_documents": ["TODO: verify"]
-    },
-    {
-      "name": "נכות",
-      "eligibility_criteria": "TODO: verify",
-      "discount_percentage": "TODO: verify",
-      "income_threshold": "TODO: verify",
-      "required_documents": ["TODO: verify"]
-    }
+    {"name": "אזרח ותיק – מקבל קצבה מביטוח לאומי", "discount_percentage": "12.5%", "area_limit": "עד 100 מ\"ר", "income_threshold": "לא רלוונטי", "required_documents": ["לא אומת – לבדוק בטופס העירוני"]},
+    {"name": "אזרח ותיק – קצבה מביטוח לאומי + הבטחת הכנסה", "discount_percentage": "100%", "area_limit": "עד 100 מ\"ר", "income_threshold": "לא רלוונטי", "required_documents": ["לא אומת – לבדוק בטופס העירוני"]},
+    {"name": "קצבת זקנה לנכה", "discount_percentage": "100%", "area_limit": "עד 100 מ\"ר", "income_threshold": "לא רלוונטי", "required_documents": ["לא אומת – לבדוק בטופס העירוני"]},
+    {"name": "אזרח ותיק – לפי מבחן הכנסה", "discount_percentage": "30%", "area_limit": "עד 100 מ\"ר", "income_threshold": "לא אומת – טבלת 2026 לא הייתה נגישה", "required_documents": ["לא אומת – לבדוק בטופס העירוני"]},
+    {"name": "מקבל גמלת סיעוד", "discount_percentage": "70%", "area_limit": "כל שטח הדירה", "income_threshold": "לא רלוונטי", "required_documents": ["לא אומת – לבדוק בטופס העירוני"]},
+    {"name": "הכנסה נמוכה", "discount_percentage": "20%–90% לפי מספר נפשות והכנסה", "area_limit": "כל שטח הדירה", "income_threshold": "לא אומת – טבלת 2026 לא הייתה נגישה", "required_documents": ["לא אומת – לבדוק בטופס העירוני"]},
+    {"name": "נכות רפואית 90% ומעלה", "discount_percentage": "40%", "area_limit": "כל שטח הדירה", "income_threshold": "לא רלוונטי", "required_documents": ["לא אומת – לבדוק בטופס העירוני"]},
+    {"name": "אי-כושר השתכרות 75% ומעלה", "discount_percentage": "80%", "area_limit": "כל שטח הדירה", "income_threshold": "לא רלוונטי", "required_documents": ["לא אומת – לבדוק בטופס העירוני"]}
+  ],
+  "sources": [
+    "https://www.tel-aviv.gov.il/Residents/Arnona/Pages/PrivateDiscounts.aspx",
+    "https://www.tel-aviv.gov.il/Residents/Arnona/Pages/ArnonaDiscounts.aspx",
+    "https://www5.tel-aviv.gov.il/TlvFormCollection/TlvArnona/TlvDiscountRequest/PersonalDetails.aspx"
   ]
 }

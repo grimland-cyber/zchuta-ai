@@ -55,7 +55,10 @@ class GrokTests(unittest.TestCase):
         result = json.loads(tool_message["content"])
         self.assertEqual(result["answers"], answers)
         self.assertEqual(result["rules"], json.loads(app.RULES_PATH.read_text(encoding="utf-8")))
-        self.assertTrue(all(track["required_documents"] == ["TODO: verify"] for track in result["rules"]["tracks"]))
+        self.assertTrue(all(
+            track["required_documents"] == ["לא אומת – לבדוק בטופס העירוני"]
+            for track in result["rules"]["tracks"]
+        ))
 
     def test_invalid_rules_are_rejected(self):
         with patch.object(app, "RULES_PATH") as path:
