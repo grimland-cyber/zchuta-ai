@@ -1,0 +1,26 @@
+{
+  "note": "כל המסלולים, התנאים והמסמכים ברשימה הם כיווני בדיקה בלבד ויש לאמת אותם מול מקורות רשמיים.",
+  "tracks": [
+    {
+      "name": "אזרח ותיק",
+      "eligibility_criteria": "TODO: verify",
+      "discount_percentage": "TODO: verify",
+      "income_threshold": "TODO: verify",
+      "required_documents": ["TODO: verify"]
+    },
+    {
+      "name": "אזרח ותיק המקבל השלמת הכנסה",
+      "eligibility_criteria": "TODO: verify",
+      "discount_percentage": "TODO: verify",
+      "income_threshold": "TODO: verify",
+      "required_documents": ["TODO: verify"]
+    },
+    {
+      "name": "נכות",
+      "eligibility_criteria": "TODO: verify",
+      "discount_percentage": "TODO: verify",
+      "income_threshold": "TODO: verify",
+      "required_documents": ["TODO: verify"]
+    }
+  ]
+}
